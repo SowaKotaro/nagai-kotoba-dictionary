@@ -3,7 +3,32 @@ import { BrowserRouter as Router, Routes, Route, Link, useNavigate, useParams } 
 import { Prism as SyntaxHighlighter } from 'react-syntax-highlighter';
 import { vscDarkPlus } from 'react-syntax-highlighter/dist/esm/styles/prism';
 import initialData from './data/src_sample.json';
+import annotationContents from '../annotation_contents.md?raw';
 import './App.css';
+
+function parseMarkdownCategories(markdown) {
+  const tree = {};
+  let currentCategory = null;
+
+  const lines = markdown.split('\n');
+  for (const line of lines) {
+    const trimmed = line.trim();
+    if (trimmed.startsWith('# ')) {
+      currentCategory = trimmed.substring(2).trim();
+      if (currentCategory && !tree[currentCategory]) {
+        tree[currentCategory] = {};
+      }
+    } else if (trimmed.startsWith('- ') && currentCategory) {
+      const subcategory = trimmed.substring(2).trim();
+      if (subcategory) {
+        if (!tree[currentCategory][subcategory]) {
+          tree[currentCategory][subcategory] = [];
+        }
+      }
+    }
+  }
+  return tree;
+}
 
 function App() {
   const [data, setData] = useState([]);
@@ -20,8 +45,10 @@ function App() {
     }));
     setData(processedData);
 
-    // Build initial tree from data
-    const tree = {};
+    // Build initial tree from Markdown AND data
+    const tree = parseMarkdownCategories(annotationContents);
+
+    // Merge any extra categories found in the data (legacy support)
     processedData.forEach(item => {
       if (!item.category) return;
       if (!tree[item.category]) tree[item.category] = {};
