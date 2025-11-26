@@ -1,0 +1,911 @@
+[
+    {
+        "id": 1,
+        "original_text": "天上天下唯我独尊",
+        "furigana_text": "テンジョウテンゲユイガドクソン",
+        "length": 15,
+        "head": "テ",
+        "tail": "ン",
+        "created_at": "2025-01-18 05:32:03",
+        "category": "哲学・宗教・心理",
+        "subcategory": "宗派・教義",
+        "subsubcategory": "仏教"
+    },
+    {
+        "id": 2,
+        "original_text": "ピーターパンシンドローム",
+        "furigana_text": "ピーターパンシンドローム",
+        "length": 12,
+        "head": "ピ",
+        "tail": "ム",
+        "created_at": "2025-01-18 05:45:27",
+        "category": "哲学・宗教・心理",
+        "subcategory": "心理学・行動科学",
+        "subsubcategory": ""
+    },
+    {
+        "id": 3,
+        "original_text": "強く風が吹いている",
+        "furigana_text": "ツヨクカゼガフイテイル",
+        "length": 11,
+        "head": "ツ",
+        "tail": "ル",
+        "created_at": "2025-01-18 05:49:32"
+    },
+    {
+        "id": 4,
+        "original_text": "ボストン茶会事件",
+        "furigana_text": "ボストンチャカイジケン",
+        "length": 11,
+        "head": "ボ",
+        "tail": "ン",
+        "created_at": "2025-01-18 06:35:20"
+    },
+    {
+        "id": 5,
+        "original_text": "メソポタミア文明",
+        "furigana_text": "メソポタミアブンメイ",
+        "length": 10,
+        "head": "メ",
+        "tail": "イ",
+        "created_at": "2025-01-18 06:35:20"
+    },
+    {
+        "id": 6,
+        "original_text": "活版印刷術",
+        "furigana_text": "カッパンインサツジュツ",
+        "length": 11,
+        "head": "カ",
+        "tail": "ツ",
+        "created_at": "2025-01-18 06:35:20"
+    },
+    {
+        "id": 7,
+        "original_text": "エレクトロニック・アーツ",
+        "furigana_text": "エレクトロニックアーツ",
+        "length": 11,
+        "head": "エ",
+        "tail": "ツ",
+        "created_at": "2025-01-18 06:35:20"
+    },
+    {
+        "id": 8,
+        "original_text": "Dead by Daylight",
+        "furigana_text": "デッドバイデイライト",
+        "length": 10,
+        "head": "デ",
+        "tail": "ト",
+        "created_at": "2025-01-18 06:35:20"
+    },
+    {
+        "id": 9,
+        "original_text": "ハッピーツリーフレンズ",
+        "furigana_text": "ハッピーツリーフレンズ",
+        "length": 11,
+        "head": "ハ",
+        "tail": "ズ",
+        "created_at": "2025-01-18 06:35:20"
+    },
+    {
+        "id": 10,
+        "original_text": "好きこそ物の上手なれ",
+        "furigana_text": "スキコソモノノジョウズナレ",
+        "length": 13,
+        "head": "ス",
+        "tail": "レ",
+        "created_at": "2025-01-18 06:35:20"
+    },
+    {
+        "id": 11,
+        "original_text": "栴檀は双葉より芳し",
+        "furigana_text": "センダンハフタバヨリカンバシ",
+        "length": 14,
+        "head": "セ",
+        "tail": "シ",
+        "created_at": "2025-01-18 06:35:20"
+    },
+    {
+        "id": 12,
+        "original_text": "バミューダトライアングル",
+        "furigana_text": "バミューダトライアングル",
+        "length": 12,
+        "head": "バ",
+        "tail": "ル",
+        "created_at": "2025-01-18 06:35:20"
+    },
+    {
+        "id": 13,
+        "original_text": "エルニーニョ現象",
+        "furigana_text": "エルニーニョゲンショウ",
+        "length": 11,
+        "head": "エ",
+        "tail": "ウ",
+        "created_at": "2025-01-18 06:35:20"
+    },
+    {
+        "id": 14,
+        "original_text": "殺す時間を殺すための時間",
+        "furigana_text": "コロスジカンヲコロスタメノジカン",
+        "length": 16,
+        "head": "コ",
+        "tail": "ン",
+        "created_at": "2025-01-18 06:35:20"
+    },
+    {
+        "id": 15,
+        "original_text": "パラジクロロベンゼン",
+        "furigana_text": "パラジクロロベンゼン",
+        "length": 10,
+        "head": "パ",
+        "tail": "ン",
+        "created_at": "2025-01-18 06:35:20"
+    },
+    {
+        "id": 16,
+        "original_text": "傘連判状",
+        "furigana_text": "カラカサレンパンジョウ",
+        "length": 11,
+        "head": "カ",
+        "tail": "ウ",
+        "created_at": "2025-01-18 06:36:49"
+    },
+    {
+        "id": 17,
+        "original_text": "不完全性定理",
+        "furigana_text": "フカンゼンセイテイリ",
+        "length": 10,
+        "head": "フ",
+        "tail": "リ",
+        "created_at": "2025-01-18 06:36:49"
+    },
+    {
+        "id": 18,
+        "original_text": "ヒルベルトプログラム",
+        "furigana_text": "ヒルベルトプログラム",
+        "length": 10,
+        "head": "ヒ",
+        "tail": "ム",
+        "created_at": "2025-01-18 06:36:49"
+    },
+    {
+        "id": 19,
+        "original_text": "非現実の王国で",
+        "furigana_text": "ヒゲンジツノオウコクデ",
+        "length": 11,
+        "head": "ヒ",
+        "tail": "デ",
+        "created_at": "2025-01-18 06:36:49"
+    },
+    {
+        "id": 20,
+        "original_text": "イックションペ＝カットゥーヂャ",
+        "furigana_text": "イックションペカットゥーヂャ",
+        "length": 14,
+        "head": "イ",
+        "tail": "ヤ",
+        "created_at": "2025-01-18 06:36:49"
+    },
+    {
+        "id": 21,
+        "original_text": "村上飛車角抜きで斉藤",
+        "furigana_text": "ムラカミヒシャカクヌキデサイトウ",
+        "length": 16,
+        "head": "ム",
+        "tail": "ウ",
+        "created_at": "2025-01-18 06:36:49"
+    },
+    {
+        "id": 22,
+        "original_text": "もはや日記とかそういう次元ではない",
+        "furigana_text": "モハヤニッキトカソウイウジゲンデハナイ",
+        "length": 19,
+        "head": "モ",
+        "tail": "イ",
+        "created_at": "2025-01-18 06:36:49"
+    },
+    {
+        "id": 23,
+        "original_text": "ヴァーチャル・インサニティ",
+        "furigana_text": "ヴァーチャルインサニティ",
+        "length": 12,
+        "head": "ヴ",
+        "tail": "イ",
+        "created_at": "2025-01-18 06:36:49"
+    },
+    {
+        "id": 24,
+        "original_text": "山田ルイ53世",
+        "furigana_text": "ヤマダルイゴジュウサンセイ",
+        "length": 13,
+        "head": "ヤ",
+        "tail": "イ",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 25,
+        "original_text": "8.6秒バズーカー",
+        "furigana_text": "ハッテンロクビョウバズーカー",
+        "length": 14,
+        "head": "ハ",
+        "tail": "カ",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 26,
+        "original_text": "好きな惣菜発表ドラゴン",
+        "furigana_text": "スキナソウザイハッピョウドラゴン",
+        "length": 16,
+        "head": "ス",
+        "tail": "ン",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 27,
+        "original_text": "惑星ソラリスのラストの、びしょびしょの実家でびしょびしょの父親と抱き合うびしょびしょの主人公",
+        "furigana_text": "ワクセイソラリスノラストノビショビショノジッカデビショビショノチチオヤトダキアウビショビショノシュジンコウ",
+        "length": 53,
+        "head": "ワ",
+        "tail": "ウ",
+        "created_at": "2025-01-18 07:22:42",
+        "category": "文書・出版物",
+        "subcategory": "小説・エッセイ・物語",
+        "subsubcategory": ""
+    },
+    {
+        "id": 28,
+        "original_text": "ブラック・マジシャン・ガール",
+        "furigana_text": "ブラックマジシャンガール",
+        "length": 12,
+        "head": "ブ",
+        "tail": "ル",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 29,
+        "original_text": "涼宮ハルヒの憂鬱",
+        "furigana_text": "スズミヤハルヒノユウウツ",
+        "length": 12,
+        "head": "ス",
+        "tail": "ツ",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 30,
+        "original_text": "メタボリックシンドローム",
+        "furigana_text": "メタボリックシンドローム",
+        "length": 12,
+        "head": "メ",
+        "tail": "ム",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 31,
+        "original_text": "嵌合暗翳庭",
+        "furigana_text": "カンゴウアンエイテイ",
+        "length": 10,
+        "head": "カ",
+        "tail": "イ",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 32,
+        "original_text": "アンティグア・バーブーダ",
+        "furigana_text": "アンティグアバーブーダ",
+        "length": 11,
+        "head": "ア",
+        "tail": "ダ",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 33,
+        "original_text": "比叡山延暦寺",
+        "furigana_text": "ヒエイザンエンリャクジ",
+        "length": 11,
+        "head": "ヒ",
+        "tail": "ジ",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 34,
+        "original_text": "延喜式神名帳",
+        "furigana_text": "エンギシキジンミョウチョウ",
+        "length": 13,
+        "head": "エ",
+        "tail": "ウ",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 35,
+        "original_text": "ゴールドマンサックス",
+        "furigana_text": "ゴールドマンサックス",
+        "length": 10,
+        "head": "ゴ",
+        "tail": "ス",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 36,
+        "original_text": "イナビカリ修練場",
+        "furigana_text": "イナビカリシュウレンジョウ",
+        "length": 13,
+        "head": "イ",
+        "tail": "ウ",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 37,
+        "original_text": "ファンタスティック・プラネット",
+        "furigana_text": "ファンタスティックプラネット",
+        "length": 14,
+        "head": "フ",
+        "tail": "ト",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 38,
+        "original_text": "ファンタスティック・フォー",
+        "furigana_text": "ファンタスティックフォー",
+        "length": 12,
+        "head": "フ",
+        "tail": "オ",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 39,
+        "original_text": "ファンタスティック・ビースト",
+        "furigana_text": "ファンタスティックビースト",
+        "length": 13,
+        "head": "フ",
+        "tail": "ト",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 40,
+        "original_text": "セオドア・ルーズベルト",
+        "furigana_text": "セオドアルーズベルト",
+        "length": 10,
+        "head": "セ",
+        "tail": "ト",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 41,
+        "original_text": "東京証券取引所",
+        "furigana_text": "トウキョウショウケントリヒキジョ",
+        "length": 16,
+        "head": "ト",
+        "tail": "ヨ",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 42,
+        "original_text": "マイスイートメモリーズ",
+        "furigana_text": "マイスイートメモリーズ",
+        "length": 11,
+        "head": "マ",
+        "tail": "ズ",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 43,
+        "original_text": "リミテッド・アニメーション",
+        "furigana_text": "リミテッドアニメーション",
+        "length": 12,
+        "head": "リ",
+        "tail": "ン",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 44,
+        "original_text": "銀河鉄道の夜",
+        "furigana_text": "ギンガテツドウノヨル",
+        "length": 10,
+        "head": "ギ",
+        "tail": "ル",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 45,
+        "original_text": "銀河鉄道999",
+        "furigana_text": "ギンガテツドウスリーナイン",
+        "length": 13,
+        "head": "ギ",
+        "tail": "ン",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 46,
+        "original_text": "宇宙戦艦ヤマト",
+        "furigana_text": "ウチュウセンカンヤマト",
+        "length": 11,
+        "head": "ウ",
+        "tail": "ト",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 47,
+        "original_text": "ジャングルの王者ターちゃん",
+        "furigana_text": "ジャングルノオウジャターチャン",
+        "length": 15,
+        "head": "ジ",
+        "tail": "ン",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 48,
+        "original_text": "クリスマスマーケット",
+        "furigana_text": "クリスマスマーケット",
+        "length": 10,
+        "head": "ク",
+        "tail": "ト",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 49,
+        "original_text": "前田建設ファンタジー営業部",
+        "furigana_text": "マエダケンセツファンタジーエイギョウブ",
+        "length": 19,
+        "head": "マ",
+        "tail": "ブ",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 50,
+        "original_text": "フライディ・チャイナタウン",
+        "furigana_text": "フライディチャイナタウン",
+        "length": 12,
+        "head": "フ",
+        "tail": "ン",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 51,
+        "original_text": "吉本印天然素材",
+        "furigana_text": "ヨシモトジルシテンネンソザイ",
+        "length": 14,
+        "head": "ヨ",
+        "tail": "イ",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 52,
+        "original_text": "花は桜木人は武士",
+        "furigana_text": "ハナハサクラギヒトハブシ",
+        "length": 12,
+        "head": "ハ",
+        "tail": "シ",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 53,
+        "original_text": "機動戦士ガンダム",
+        "furigana_text": "キドウセンシガンダム",
+        "length": 10,
+        "head": "キ",
+        "tail": "ム",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 54,
+        "original_text": "富嶽三十六景",
+        "furigana_text": "フガクサンジュウロッケイ",
+        "length": 12,
+        "head": "フ",
+        "tail": "イ",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 55,
+        "original_text": "プロテスタンティズムの倫理と資本主義の精神",
+        "furigana_text": "プロテスタンティズムノリンリトシホンシュギノセイシン",
+        "length": 26,
+        "head": "プ",
+        "tail": "ン",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 56,
+        "original_text": "トータルコーディネート",
+        "furigana_text": "トータルコーディネート",
+        "length": 11,
+        "head": "ト",
+        "tail": "ト",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 57,
+        "original_text": "武士は食わねど高楊枝",
+        "furigana_text": "ブシハクワネドタカヨウジ",
+        "length": 12,
+        "head": "ブ",
+        "tail": "ジ",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 58,
+        "original_text": "パンティ&ストッキングwithガーターベルト",
+        "furigana_text": "パンティアンドストッキングウィズガーターベルト",
+        "length": 23,
+        "head": "パ",
+        "tail": "ト",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 59,
+        "original_text": "会議は踊る、されど進まず",
+        "furigana_text": "カイギハオドルサレドススマズ",
+        "length": 14,
+        "head": "カ",
+        "tail": "ズ",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 60,
+        "original_text": "マリリン・ボス・サバント",
+        "furigana_text": "マリリンボスサバント",
+        "length": 10,
+        "head": "マ",
+        "tail": "ト",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 61,
+        "original_text": "東方見聞録",
+        "furigana_text": "トウホウケンブンロク",
+        "length": 10,
+        "head": "ト",
+        "tail": "ク",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 62,
+        "original_text": "ゲティスバーグ演説",
+        "furigana_text": "ゲティスバーグエンゼツ",
+        "length": 11,
+        "head": "ゲ",
+        "tail": "ツ",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 63,
+        "original_text": "エアコンぶんぶんお姉さん",
+        "furigana_text": "エアコンブンブンオネエサン",
+        "length": 13,
+        "head": "エ",
+        "tail": "ン",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 64,
+        "original_text": "国士無双十三面待ち",
+        "furigana_text": "コクシムソウジュウサンメンマチ",
+        "length": 15,
+        "head": "コ",
+        "tail": "チ",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 65,
+        "original_text": "ボルシア・メンヒェングラートバッハ",
+        "furigana_text": "ボルシアメンヒェングラートバッハ",
+        "length": 16,
+        "head": "ボ",
+        "tail": "ハ",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 66,
+        "original_text": "ボルシア・ドルトムント",
+        "furigana_text": "ボルシアドルトムント",
+        "length": 10,
+        "head": "ボ",
+        "tail": "ト",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 67,
+        "original_text": "アルベルト・アインシュタイン",
+        "furigana_text": "アルベルトアインシュタイン",
+        "length": 13,
+        "head": "ア",
+        "tail": "ン",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 68,
+        "original_text": "アクリルキーホルダー",
+        "furigana_text": "アクリルキーホルダー",
+        "length": 10,
+        "head": "ア",
+        "tail": "ダ",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 69,
+        "original_text": "谷町四丁目",
+        "furigana_text": "タニマチヨンチョウメ",
+        "length": 10,
+        "head": "タ",
+        "tail": "メ",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 70,
+        "original_text": "谷町六丁目",
+        "furigana_text": "タニマチロクチョウメ",
+        "length": 10,
+        "head": "タ",
+        "tail": "メ",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 71,
+        "original_text": "谷町九丁目",
+        "furigana_text": "タニマチキュウチョウメ",
+        "length": 11,
+        "head": "タ",
+        "tail": "メ",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 72,
+        "original_text": "緊急地震速報",
+        "furigana_text": "キンキュウジシンソクホウ",
+        "length": 12,
+        "head": "キ",
+        "tail": "ウ",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 73,
+        "original_text": "初期微動継続時間",
+        "furigana_text": "ショキビドウケイゾクジカン",
+        "length": 13,
+        "head": "シ",
+        "tail": "ン",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 74,
+        "original_text": "自転車操業",
+        "furigana_text": "ジテンシャソウギョウ",
+        "length": 10,
+        "head": "ジ",
+        "tail": "ウ",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 75,
+        "original_text": "ルーブル美術館",
+        "furigana_text": "ルーブルビジュツカン",
+        "length": 10,
+        "head": "ル",
+        "tail": "ン",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 76,
+        "original_text": "大正デモクラシー",
+        "furigana_text": "タイショウデモクラシー",
+        "length": 11,
+        "head": "タ",
+        "tail": "シ",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 77,
+        "original_text": "中点連結定理",
+        "furigana_text": "チュウテンレンケツテイリ",
+        "length": 12,
+        "head": "チ",
+        "tail": "リ",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 78,
+        "original_text": "レオンハルト・オイラー",
+        "furigana_text": "レオンハルトオイラー",
+        "length": 10,
+        "head": "レ",
+        "tail": "ラ",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 79,
+        "original_text": "グレートバリアリーフ",
+        "furigana_text": "グレートバリアリーフ",
+        "length": 10,
+        "head": "グ",
+        "tail": "フ",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 80,
+        "original_text": "セミウィンザーノット",
+        "furigana_text": "セミウィンザーノット",
+        "length": 10,
+        "head": "セ",
+        "tail": "ト",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 81,
+        "original_text": "二段階認証",
+        "furigana_text": "ニダンカイニンショウ",
+        "length": 10,
+        "head": "ニ",
+        "tail": "ウ",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 82,
+        "original_text": "フーリエ級数展開",
+        "furigana_text": "フーリエキュウスウテンカイ",
+        "length": 13,
+        "head": "フ",
+        "tail": "イ",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 83,
+        "original_text": "南無妙法蓮華経",
+        "furigana_text": "ナムミョウホウレンゲキョウ",
+        "length": 13,
+        "head": "ナ",
+        "tail": "ウ",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 84,
+        "original_text": "公事方御定書",
+        "furigana_text": "クジカタオサダメガキ",
+        "length": 10,
+        "head": "ク",
+        "tail": "キ",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 85,
+        "original_text": "クライマックスシリーズ",
+        "furigana_text": "クライマックスシリーズ",
+        "length": 11,
+        "head": "ク",
+        "tail": "ズ",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 86,
+        "original_text": "フェレンゲルシュターデン現象",
+        "furigana_text": "フェレンゲルシュターデンゲンショウ",
+        "length": 17,
+        "head": "フ",
+        "tail": "ウ",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 87,
+        "original_text": "セブン&アイ・ホールディングス",
+        "furigana_text": "セブンアイホールディングス",
+        "length": 13,
+        "head": "セ",
+        "tail": "ス",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 88,
+        "original_text": "Mrs.GREENAPPLE",
+        "furigana_text": "ミセスグリーンアップル",
+        "length": 11,
+        "head": "ミ",
+        "tail": "ル",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 89,
+        "original_text": "04 Limited Sazabys",
+        "furigana_text": "フォーリミテッドサザビーズ",
+        "length": 13,
+        "head": "フ",
+        "tail": "ズ",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 90,
+        "original_text": "レッドストーン回路",
+        "furigana_text": "レッドストーンカイロ",
+        "length": 10,
+        "head": "レ",
+        "tail": "ロ",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 91,
+        "original_text": "アナと雪の女王",
+        "furigana_text": "アナトユキノジョオウ",
+        "length": 10,
+        "head": "ア",
+        "tail": "ウ",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 92,
+        "original_text": "ファーストサマーウイカ",
+        "furigana_text": "ファーストサマーウイカ",
+        "length": 11,
+        "head": "フ",
+        "tail": "カ",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 93,
+        "original_text": "リーグ・オブ・レジェンド",
+        "furigana_text": "リーグオブレジェンド",
+        "length": 10,
+        "head": "リ",
+        "tail": "ド",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 94,
+        "original_text": "日本放送協会",
+        "furigana_text": "ニッポンホウソウキョウカイ",
+        "length": 13,
+        "head": "ニ",
+        "tail": "イ",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 95,
+        "original_text": "ボスニア・ヘルツェゴビナ",
+        "furigana_text": "ボスニアヘルツェゴビナ",
+        "length": 11,
+        "head": "ボ",
+        "tail": "ナ",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 96,
+        "original_text": "セブンセグメントディスプレイ",
+        "furigana_text": "セブンセグメントディスプレイ",
+        "length": 14,
+        "head": "セ",
+        "tail": "イ",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 97,
+        "original_text": "後悔先に立たず",
+        "furigana_text": "コウカイサキニタタズ",
+        "length": 10,
+        "head": "コ",
+        "tail": "ズ",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 98,
+        "original_text": "フライパンサンドイッチ",
+        "furigana_text": "フライパンサンドイッチ",
+        "length": 11,
+        "head": "フ",
+        "tail": "チ",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 99,
+        "original_text": "ラブライブサンシャイン",
+        "furigana_text": "ラブライブサンシャイン",
+        "length": 11,
+        "head": "ラ",
+        "tail": "ン",
+        "created_at": "2025-01-18 07:22:42"
+    },
+    {
+        "id": 100,
+        "original_text": "乱射乱撃雨霰",
+        "furigana_text": "ランシャランゲキアメアラレ",
+        "length": 13,
+        "head": "ラ",
+        "tail": "レ",
+        "created_at": "2025-01-18 07:22:42"
+    }
+]
