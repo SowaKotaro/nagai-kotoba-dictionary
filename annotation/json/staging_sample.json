@@ -39,7 +39,10 @@
         "length": 11,
         "head": "ボ",
         "tail": "ン",
-        "created_at": "2025-01-18 06:35:20"
+        "created_at": "2025-01-18 06:35:20",
+        "category": "芸術・音楽・演劇・スポーツ・娯楽",
+        "subcategory": "現代芸術",
+        "subsubcategory": ""
     },
     {
         "id": 5,

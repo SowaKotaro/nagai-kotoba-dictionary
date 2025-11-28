@@ -1,3 +1,4 @@
+import { useState, useEffect, useRef } from 'react';
 import { useParams, useNavigate, Link } from 'react-router-dom';
 import { Prism as SyntaxHighlighter } from 'react-syntax-highlighter';
 import { vscDarkPlus } from 'react-syntax-highlighter/dist/esm/styles/prism';
@@ -12,6 +13,49 @@ export default function DetailView({ data, originalData, tree, onAnnotationChang
 
     // Find original item
     const originalItem = originalData.find(d => d.id === itemId);
+
+    // Resizable Split View Logic
+    const [leftPanelWidth, setLeftPanelWidth] = useState(40); // Initial width in percentage
+    const isResizing = useRef(false);
+
+    const startResizing = (e) => {
+        isResizing.current = true;
+        document.addEventListener('mousemove', resize);
+        document.addEventListener('mouseup', stopResizing);
+        document.body.style.cursor = 'col-resize';
+        document.body.style.userSelect = 'none'; // Prevent text selection while dragging
+    };
+
+    const stopResizing = () => {
+        isResizing.current = false;
+        document.removeEventListener('mousemove', resize);
+        document.removeEventListener('mouseup', stopResizing);
+        document.body.style.cursor = 'default';
+        document.body.style.userSelect = 'auto';
+    };
+
+    const resize = (e) => {
+        if (isResizing.current) {
+            const container = document.querySelector('.split-view');
+            if (container) {
+                const containerRect = container.getBoundingClientRect();
+                const newLeftWidth = ((e.clientX - containerRect.left) / containerRect.width) * 100;
+
+                // Limit the width between 20% and 80%
+                if (newLeftWidth > 20 && newLeftWidth < 80) {
+                    setLeftPanelWidth(newLeftWidth);
+                }
+            }
+        }
+    };
+
+    // Cleanup event listeners on unmount
+    useEffect(() => {
+        return () => {
+            document.removeEventListener('mousemove', resize);
+            document.removeEventListener('mouseup', stopResizing);
+        };
+    }, []);
 
     if (!item) return <div>Item not found</div>;
 
@@ -101,7 +145,7 @@ export default function DetailView({ data, originalData, tree, onAnnotationChang
             </div>
 
             <div className="split-view">
-                <div className="left-panel">
+                <div className="left-panel" style={{ flex: `0 0 ${leftPanelWidth}%` }}>
                     <div className="panel-content">
                         <h2 className="detail-title">{item.original_text}</h2>
                         <p className="detail-furigana">{item.furigana_text}</p>
@@ -137,7 +181,12 @@ export default function DetailView({ data, originalData, tree, onAnnotationChang
                     </div>
                 </div>
 
-                <div className="right-panel">
+                <div
+                    className="resizer"
+                    onMouseDown={startResizing}
+                ></div>
+
+                <div className="right-panel" style={{ flex: 1 }}>
                     <div className="json-preview-container">
                         <div className="json-preview-pane">
                             <h3>Original (src_sample.json)</h3>
