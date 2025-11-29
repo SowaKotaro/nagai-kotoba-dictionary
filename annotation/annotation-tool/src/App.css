@@ -239,7 +239,7 @@ h1 {
 select,
 input {
   padding: 10px;
-  border-radius: 6px;
+  border-radius: 3px;
   border: 1px solid #ccc;
   font-size: 1rem;
   width: 100%;
@@ -342,6 +342,7 @@ input {
   width: 800px;
   max-width: 90%;
   max-height: 80vh;
+  min-height: 500px;
   display: flex;
   flex-direction: column;
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
@@ -366,7 +367,7 @@ input {
   color: var(--text-color);
   font-size: 1.2rem;
   padding: 4px 8px;
-  border-radius: 6px;
+  border-radius: 3px;
   cursor: pointer;
   transition: background 0.2s, color 0.2s;
 }
@@ -394,6 +395,10 @@ input {
   border-bottom: 1px solid #eee;
 }
 
+.add-root button {
+  border-radius: 3px;
+}
+
 .tree-root {
   list-style: none;
   padding: 0;
@@ -409,7 +414,7 @@ input {
   align-items: center;
   gap: 8px;
   padding: 5px;
-  border-radius: 4px;
+  border-radius: 3px;
 }
 
 .node-content:hover {
@@ -451,7 +456,7 @@ input {
   cursor: pointer;
   font-size: 1rem;
   padding: 2px 5px;
-  border-radius: 4px;
+  border-radius: 3px;
   color: #666;
   /* Fixed color for visibility */
 }
@@ -520,7 +525,7 @@ input {
   background-color: var(--primary-color);
   color: white;
   border: none;
-  border-radius: 4px;
+  border-radius: 3px;
   font-size: 0.85rem;
   cursor: pointer;
   font-weight: 500;
@@ -536,7 +541,7 @@ input {
 }
 
 .sm-btn {
-  padding: 4px 12px;
+  padding: 4px 8px;
   font-size: 0.85rem;
   border-radius: 4px;
   border: 1px solid #999;
@@ -559,4 +564,78 @@ input {
 
 .edit-mode input {
   padding: 4px 8px;
+  width: auto;
+  max-width: 150px;
+}
+
+/* Tag Manager Horizontal Layout */
+.tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 10px 0;
+  list-style: none;
+}
+
+.tag-item {
+  display: flex;
+  align-items: center;
+  background: #f5f5f5;
+  padding: 3px 4px 3px 6px;
+  border-radius: 3px;
+  border: 1px solid #ddd;
+  gap: 6px;
+  transition: background 0.2s;
+}
+
+.tag-item:hover {
+  background: #e8e8e8;
+}
+
+.tag-item .node-name {
+  font-weight: 500;
+  font-size: 0.9rem;
+}
+
+.tag-item .node-actions {
+  display: flex;
+  margin-left: auto;
+  gap: 0px;
+  opacity: 0.5;
+  transition: opacity 0.2s;
+}
+
+.tag-item:hover .node-actions {
+  opacity: 1;
+}
+
+.tag-item .edit-mode {
+  gap: 2px;
+}
+
+.tag-item .edit-mode input {
+  font-size: 0.9rem;
+  padding: 3px 6px;
+  margin: 0;
+  height: auto;
+  width: auto;
+  min-width: 60px;
+  max-width: 150px;
+  background: white;
+  color: var(--text-color);
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  outline: none;
+}
+
+.tag-item .edit-mode input:focus {
+  color: #000;
+  border-color: #ccc;
+  box-shadow: 0 0 0 1px #ccc;
+}
+
+
+.tag-item .icon-btn {
+  font-size: 0.9rem;
+  padding: 0 2px;
 }

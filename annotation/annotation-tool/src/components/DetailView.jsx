@@ -4,7 +4,7 @@ import { Prism as SyntaxHighlighter } from 'react-syntax-highlighter';
 import { vscDarkPlus } from 'react-syntax-highlighter/dist/esm/styles/prism';
 import SelectionGroup from './SelectionGroup';
 
-export default function DetailView({ data, originalData, tree, onAnnotationChange }) {
+export default function DetailView({ data, originalData, tree, tagTypes, onAnnotationChange }) {
     const { id } = useParams();
     const navigate = useNavigate();
     const itemId = parseInt(id, 10);
@@ -80,11 +80,34 @@ export default function DetailView({ data, originalData, tree, onAnnotationChang
         ? tree[item.category][item.subcategory]
         : [];
 
+    // orderKeysで定義した順番でJSONを並び替える
+    function reorderJson(json) {
+        const jsonCopy = {};
+        const orderKeys = [
+            'id',
+            'original_text',
+            'furigana_text',
+            'head',
+            'tail',
+            'length',
+            'noun_type',
+            'category',
+            'subcategory',
+            'subsubcategory',
+            'entity_type',
+            'created_at',
+        ];
+        for (const key of orderKeys) {
+            jsonCopy[key] = json[key];
+        }
+        return jsonCopy;
+    }
+
     // Helper component for JSON diff visualization
     function JsonDiffViewer({ json, compareJson }) {
         if (!json) return null;
 
-        const jsonString = JSON.stringify(json, null, 4);
+        const jsonString = JSON.stringify(reorderJson(json), null, 4);
         const lines = jsonString.split('\n');
 
         // 差分のあるキーのセットを作成
@@ -147,12 +170,19 @@ export default function DetailView({ data, originalData, tree, onAnnotationChang
             <div className="split-view">
                 <div className="left-panel" style={{ flex: `0 0 ${leftPanelWidth}%` }}>
                     <div className="panel-content">
-                        <h2 className="detail-title">{item.original_text}</h2>
+                        <h1 className="detail-title">{item.original_text}</h1>
                         <p className="detail-furigana">{item.furigana_text}</p>
 
                         <div className="annotation-section">
-                            <h3>Annotations</h3>
-
+                            {tagTypes && tagTypes.noun_types && (
+                                <SelectionGroup
+                                    label="Noun Type"
+                                    options={tagTypes.noun_types}
+                                    selectedValue={item.noun_type}
+                                    onChange={(val) => onAnnotationChange(item.id, 'noun_type', val)}
+                                />
+                            )}
+                            <hr style={{ margin: '0' }} />
                             <SelectionGroup
                                 label="Category"
                                 options={categoryOptions}
@@ -177,6 +207,16 @@ export default function DetailView({ data, originalData, tree, onAnnotationChang
                                     onChange={(val) => onAnnotationChange(item.id, 'subsubcategory', val)}
                                 />
                             )}
+                            <hr style={{ margin: '0' }} />
+                            {tagTypes && tagTypes.entity_types && (
+                                <SelectionGroup
+                                    label="Entity Type"
+                                    options={tagTypes.entity_types}
+                                    selectedValue={item.entity_type}
+                                    onChange={(val) => onAnnotationChange(item.id, 'entity_type', val)}
+                                />
+                            )}
+
                         </div>
                     </div>
                 </div>

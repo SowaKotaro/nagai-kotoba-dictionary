@@ -38,6 +38,31 @@ export default defineConfig({
           }
         });
 
+        server.middlewares.use('/api/save-tags', (req, res, next) => {
+          if (req.method === 'POST') {
+            let body = '';
+            req.on('data', chunk => {
+              body += chunk.toString();
+            });
+            req.on('end', () => {
+              try {
+                const data = JSON.parse(body);
+                const yamlStr = jsyaml.dump(data);
+                const filePath = path.resolve(__dirname, 'src/tags.yaml');
+                fs.writeFileSync(filePath, yamlStr);
+                res.statusCode = 200;
+                res.end(JSON.stringify({ success: true }));
+              } catch (err) {
+                console.error('Error saving tags:', err);
+                res.statusCode = 500;
+                res.end(JSON.stringify({ error: 'Failed to save tags' }));
+              }
+            });
+          } else {
+            next();
+          }
+        });
+
         // Middleware for staging data
         server.middlewares.use('/api/staging-data', (req, res, next) => {
           if (req.method === 'GET') {

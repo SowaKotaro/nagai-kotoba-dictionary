@@ -9,7 +9,9 @@
         "created_at": "2025-01-18 05:32:03",
         "category": "哲学・宗教・心理",
         "subcategory": "宗派・教義",
-        "subsubcategory": "仏教"
+        "subsubcategory": "仏教",
+        "entity_type": "台詞",
+        "noun_type": "固有名詞"
     },
     {
         "id": 2,
@@ -21,7 +23,8 @@
         "created_at": "2025-01-18 05:45:27",
         "category": "哲学・宗教・心理",
         "subcategory": "心理学・行動科学",
-        "subsubcategory": ""
+        "subsubcategory": "通俗心理学",
+        "entity_type": "疾患"
     },
     {
         "id": 3,
@@ -30,7 +33,11 @@
         "length": 11,
         "head": "ツ",
         "tail": "ル",
-        "created_at": "2025-01-18 05:49:32"
+        "created_at": "2025-01-18 05:49:32",
+        "category": "文書・出版物",
+        "subcategory": "小説・エッセイ・物語",
+        "subsubcategory": "スポーツ小説",
+        "entity_type": "作品"
     },
     {
         "id": 4,
@@ -40,9 +47,10 @@
         "head": "ボ",
         "tail": "ン",
         "created_at": "2025-01-18 06:35:20",
-        "category": "芸術・音楽・演劇・スポーツ・娯楽",
-        "subcategory": "現代芸術",
-        "subsubcategory": ""
+        "category": "歴史・地理",
+        "subcategory": "北アメリカ史・中央アメリカ史",
+        "subsubcategory": "",
+        "entity_type": "出来事名"
     },
     {
         "id": 5,
@@ -51,7 +59,11 @@
         "length": 10,
         "head": "メ",
         "tail": "イ",
-        "created_at": "2025-01-18 06:35:20"
+        "created_at": "2025-01-18 06:35:20",
+        "category": "",
+        "subcategory": "",
+        "subsubcategory": "",
+        "entity_type": "国・都市・文明"
     },
     {
         "id": 6,
