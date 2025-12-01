@@ -1,0 +1,37 @@
+.annotation-section-container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+}
+
+.section-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #6b7280;
+    /* Gray-500 */
+    user-select: none;
+}
+
+.section-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #9ca3af;
+    /* Gray-400 */
+}
+
+.section-title {
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.section-content {
+    padding-left: 4px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}

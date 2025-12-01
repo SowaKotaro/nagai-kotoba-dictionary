@@ -11,7 +11,13 @@
         "subcategory": "宗派・教義",
         "subsubcategory": "仏教",
         "entity_type": "台詞",
-        "noun_type": "固有名詞"
+        "noun_type": "固有名詞",
+        "tokenize": [
+            {
+                "original_text": "天上 天下 唯我 独尊",
+                "furigana_text": "テンジョウ テンゲ ユイガ ドクソン"
+            }
+        ]
     },
     {
         "id": 2,
@@ -24,7 +30,14 @@
         "category": "哲学・宗教・心理",
         "subcategory": "心理学・行動科学",
         "subsubcategory": "通俗心理学",
-        "entity_type": "疾患"
+        "entity_type": "疾患・外傷",
+        "tokenize": [
+            {
+                "original_text": "ピーターパン シンドローム",
+                "furigana_text": "ピーターパン シンドローム"
+            }
+        ],
+        "noun_type": "固有名詞"
     },
     {
         "id": 3,
@@ -37,7 +50,14 @@
         "category": "文書・出版物",
         "subcategory": "小説・エッセイ・物語",
         "subsubcategory": "スポーツ小説",
-        "entity_type": "作品"
+        "entity_type": "作品名",
+        "tokenize": [
+            {
+                "original_text": "強く 風 が 吹いて いる",
+                "furigana_text": "ツヨク カゼ ガ フイテ イル"
+            }
+        ],
+        "noun_type": "固有名詞"
     },
     {
         "id": 4,
@@ -50,7 +70,14 @@
         "category": "歴史・地理",
         "subcategory": "北アメリカ史・中央アメリカ史",
         "subsubcategory": "",
-        "entity_type": "出来事名"
+        "entity_type": "出来事",
+        "tokenize": [
+            {
+                "original_text": "ボストン 茶会 事件",
+                "furigana_text": "ボストン チャカイ ジケン"
+            }
+        ],
+        "noun_type": "固有名詞"
     },
     {
         "id": 5,
@@ -60,10 +87,17 @@
         "head": "メ",
         "tail": "イ",
         "created_at": "2025-01-18 06:35:20",
-        "category": "",
-        "subcategory": "",
-        "subsubcategory": "",
-        "entity_type": "国・都市・文明"
+        "category": "歴史・地理",
+        "subcategory": "アジア史・東洋史",
+        "subsubcategory": "古代オリエント史",
+        "entity_type": "国・都市・文明",
+        "tokenize": [
+            {
+                "original_text": "メソポタミア 文明",
+                "furigana_text": "メソポタミア ブンメイ"
+            }
+        ],
+        "noun_type": "固有名詞"
     },
     {
         "id": 6,
@@ -72,7 +106,18 @@
         "length": 11,
         "head": "カ",
         "tail": "ツ",
-        "created_at": "2025-01-18 06:35:20"
+        "created_at": "2025-01-18 06:35:20",
+        "category": "歴史・地理",
+        "subcategory": "科学史・技術史",
+        "subsubcategory": "印刷技術",
+        "entity_type": "技術名",
+        "tokenize": [
+            {
+                "original_text": "活版 印刷 術",
+                "furigana_text": "カッパン インサツ ジュツ"
+            }
+        ],
+        "noun_type": "固有名詞"
     },
     {
         "id": 7,
@@ -81,7 +126,17 @@
         "length": 11,
         "head": "エ",
         "tail": "ツ",
-        "created_at": "2025-01-18 06:35:20"
+        "created_at": "2025-01-18 06:35:20",
+        "category": "芸術・音楽・演劇・スポーツ・娯楽",
+        "subcategory": "デジタルゲーム",
+        "subsubcategory": "",
+        "tokenize": [
+            {
+                "original_text": "エレクトロニック ・ アーツ",
+                "furigana_text": "エレクトロニック アーツ"
+            }
+        ],
+        "noun_type": "固有名詞"
     },
     {
         "id": 8,
@@ -90,7 +145,17 @@
         "length": 10,
         "head": "デ",
         "tail": "ト",
-        "created_at": "2025-01-18 06:35:20"
+        "created_at": "2025-01-18 06:35:20",
+        "category": "芸術・音楽・演劇・スポーツ・娯楽",
+        "subcategory": "デジタルゲーム",
+        "subsubcategory": "",
+        "tokenize": [
+            {
+                "original_text": "Dead by Daylight",
+                "furigana_text": "デッドバイデイライト"
+            }
+        ],
+        "noun_type": "固有名詞"
     },
     {
         "id": 9,
@@ -108,7 +173,18 @@
         "length": 13,
         "head": "ス",
         "tail": "レ",
-        "created_at": "2025-01-18 06:35:20"
+        "created_at": "2025-01-18 06:35:20",
+        "category": "言語",
+        "subcategory": "成句論・句構造分析",
+        "subsubcategory": "諺",
+        "entity_type": "言語表現",
+        "noun_type": "非名詞",
+        "tokenize": [
+            {
+                "original_text": "好き こそ 物 の 上手 なれ",
+                "furigana_text": "スキ コソ モノ ノ ジョウズ ナレ"
+            }
+        ]
     },
     {
         "id": 11,
@@ -822,7 +898,16 @@
         "length": 13,
         "head": "フ",
         "tail": "ズ",
-        "created_at": "2025-01-18 07:22:42"
+        "created_at": "2025-01-18 07:22:42",
+        "category": "",
+        "subcategory": "",
+        "subsubcategory": "",
+        "tokenize": [
+            {
+                "original_text": "04 Limited Sazabys",
+                "furigana_text": "フォー リミテッド サザビーズ"
+            }
+        ]
     },
     {
         "id": 90,

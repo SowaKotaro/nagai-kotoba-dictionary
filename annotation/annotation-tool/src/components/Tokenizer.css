@@ -1,0 +1,127 @@
+.tokenizer-label {
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #6b7280;
+    margin-bottom: 6px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.tokenizer-container {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    background: #ffffff;
+    padding: 5px 6px;
+    border-radius: 6px;
+    border: 1px solid #e5e7eb;
+    user-select: none;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+    transition: all 0.2s ease;
+}
+
+.tokenizer-container:hover {
+    border-color: #d1d5db;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+}
+
+.char-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+}
+
+.char-text {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #374151;
+    font-family: 'Inter', system-ui, sans-serif;
+    background: #f9fafb;
+    padding: 0 2px;
+    border-radius: 3px;
+    border: 1px solid #f3f4f6;
+    min-width: 20px;
+    /* Narrower */
+    height: 42px;
+    /* Taller (Vertically elongated) */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s;
+}
+
+.char-box:hover .char-text {
+    background: #f3f4f6;
+    border-color: #e5e7eb;
+    color: #111827;
+    transform: translateY(-1px);
+}
+
+.char-index {
+    font-size: 7px;
+    color: #d1d5db;
+    margin-top: 2px;
+    font-family: monospace;
+    opacity: 0;
+    transition: opacity 0.2s;
+    position: absolute;
+    bottom: -10px;
+    /* Move index outside to save space or hide it */
+    /* Actually, let's keep it simple. */
+    display: none;
+    /* Hide index to make it cleaner/smaller as per "chic" request? Or just keep it hidden until hover */
+}
+
+/* .char-box:hover .char-index {
+    display: block;
+    opacity: 1;
+} */
+
+.splitter {
+    cursor: pointer;
+    position: relative;
+    height: 42px;
+    /* Match char-text height */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+    width: 10px;
+    /* Very narrow default gap */
+    margin: 0;
+}
+
+.splitter:hover {
+    width: 14px;
+}
+
+.splitter.active {
+    width: 18px;
+    margin: 0 2px;
+}
+
+.splitter-line {
+    width: 1px;
+    /* Thinner line */
+    height: 20%;
+    background: #e5e7eb;
+    border-radius: 99px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.splitter:hover .splitter-line {
+    background: #9ca3af;
+    height: 60%;
+    width: 2px;
+}
+
+.splitter.active .splitter-line {
+    background: #6366f1;
+    height: 80%;
+    width: 2px;
+    box-shadow: 0 0 6px rgba(99, 102, 241, 0.4);
+}

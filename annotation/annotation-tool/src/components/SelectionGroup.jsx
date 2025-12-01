@@ -1,9 +1,8 @@
-export default function SelectionGroup({ label, options, selectedValue, onChange }) {
+export default function SelectionGroup({ options, selectedValue, onChange }) {
     if (!options || options.length === 0) return null;
 
     return (
         <div className="input-group">
-            <label>{label}</label>
             <div className="radio-group">
                 {options.map(opt => (
                     <button
