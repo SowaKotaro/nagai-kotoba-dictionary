@@ -1,0 +1,11 @@
+- name: 連濁
+- name: 半濁音化
+- name: 母音交替
+- name: 音便
+  children:
+    - イ音便
+    - ウ音便
+    - 促音便
+    - 撥音便
+- name: 音韻添加
+- name: 連声

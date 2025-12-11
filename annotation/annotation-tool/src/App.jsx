@@ -3,6 +3,7 @@ import { BrowserRouter as Router, Routes, Route, Link } from 'react-router-dom';
 import initialData from './data/src_sample.json';
 import categories from './categories.yaml';
 import tags from './tags.yaml';
+import linguistics from './linguistics.yaml';
 import CategoryManager from './components/CategoryManager';
 import TagManager from './components/TagManager';
 import ListView from './components/ListView';
@@ -324,6 +325,7 @@ function App() {
               originalData={originalData}
               tree={categoryTree}
               tagTypes={tagTypes}
+              linguistics={linguistics}
               onAnnotationChange={handleAnnotationChange}
             />
           } />
